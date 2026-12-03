@@ -24,12 +24,9 @@ jobs:
           distribution: "temurin"
           java-version: "21"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Install dependencies and sync Capacitor
         run: |
-          npm ci
+          npm install
           npx cap sync android
 
       - name: Build Debug APK
